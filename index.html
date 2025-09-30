@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shumagh Fresh - عطر الشماغ | Castle Shemagh</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="CASTLE-31.png" alt="Castle Shemagh Logo" class="logo">
+                <span class="brand-text">Castle Shemagh</span>
+            </div>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link">الرئيسية</a>
+                <a href="#problem" class="nav-link">المشكلة</a>
+                <a href="#solution" class="nav-link">الحل</a>
+                <a href="#products" class="nav-link">المنتجات</a>
+                <a href="#market" class="nav-link">السوق</a>
+                <a href="#financials" class="nav-link">الماليات</a>
+                <a href="#contact" class="nav-link">تواصل</a>
+                <button class="lang-toggle btn btn--sm btn--outline" onclick="toggleLanguage()">EN</button>
+            </div>
+            <button class="nav-toggle" onclick="toggleMobileNav()">☰</button>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-ar">Shumagh Fresh - عطر الشماغ</span>
+                        <span class="title-en hidden">Shumagh Fresh - Heritage Fragrance</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        <span class="subtitle-ar">من خيوط التراث إلى عبق المستقبل</span>
+                        <span class="subtitle-en hidden">From Heritage Threads to Fresh Fragrance</span>
+                    </p>
+                    <p class="hero-description">
+                        <span class="desc-ar">تحويل نفايات خيوط الشماغ إلى معطرات فاخرة تحافظ على التراث السعودي</span>
+                        <span class="desc-en hidden">Transforming Shemagh thread waste into premium air fresheners
+                            preserving Saudi heritage</span>
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn--primary btn--lg" onclick="scrollToSection('products')">
+                            <span class="btn-ar">اكتشف المنتجات</span>
+                            <span class="btn-en hidden">Discover Products</span>
+                        </button>
+                        <button class="btn btn--outline btn--lg" onclick="scrollToSection('financials')">
+                            <span class="btn-ar">الدراسة المالية</span>
+                            <span class="btn-en hidden">Financial Study</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="6.jpg" alt="Shumagh Fresh Products" class="hero-product-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="problem" class="section problem-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-ar">المشكلة</span>
+                <span class="title-en hidden">The Problem</span>
+            </h2>
+            <div class="problem-content">
+                <div class="problem-text">
+                    <h3 class="problem-subtitle">
+                        <span class="subtitle-ar">نفايات خيوط الشماغ في مصنع كاستل</span>
+                        <span class="subtitle-en hidden">Shemagh Thread Waste at Castle Factory</span>
+                    </h3>
+                    <div class="problem-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">2-5</div>
+                            <div class="stat-label">
+                                <span class="label-ar">أطنان سنوياً</span>
+                                <span class="label-en hidden">Tons Annually</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">
+                                <span class="label-ar">طن انبعاثات CO2</span>
+                                <span class="label-en hidden">Tons CO2 Emissions</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">
+                                <span class="label-ar">قطن طبيعي مهدور</span>
+                                <span class="label-en hidden">Natural Cotton Wasted</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="problem-description">
+                        <span class="desc-ar">تواجه شركة كاستل للشماغ تحدياً بيئياً واقتصادياً في التخلص من خيوط الشماغ
+                            المتبقية من عمليات الإنتاج، مما يشكل عبئاً مالياً وبيئياً على الشركة.</span>
+                        <span class="desc-en hidden">Castle Shemagh faces an environmental and economic challenge in
+                            disposing of leftover shemagh threads from production processes, creating a financial and
+                            environmental burden on the company.</span>
+                    </p>
+                </div>
+                <div class="problem-visual">
+                    <div class="waste-chart">
+                        <canvas id="wasteChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solution" class="section solution-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-ar">الحل المبتكر</span>
+                <span class="title-en hidden">Innovative Solution</span>
+            </h2>
+            <div class="solution-content">
+                <div class="solution-benefits">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">♻️</div>
+                        <h4 class="benefit-title">
+                            <span class="title-ar">إعادة تدوير مبتكرة</span>
+                            <span class="title-en hidden">Innovative Recycling</span>
+                        </h4>
+                        <p class="benefit-description">
+                            <span class="desc-ar">تحويل 95% من نفايات الخيوط إلى منتجات قيمة</span>
+                            <span class="desc-en hidden">Converting 95% of thread waste into valuable products</span>
+                        </p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🏛️</div>
+                        <h4 class="benefit-title">
+                            <span class="title-ar">حفظ التراث</span>
+                            <span class="title-en hidden">Heritage Preservation</span>
+                        </h4>
+                        <p class="benefit-description">
+                            <span class="desc-ar">الحفاظ على التراث السعودي في تصاميم عصرية</span>
+                            <span class="desc-en hidden">Preserving Saudi heritage in modern designs</span>
+                        </p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">💰</div>
+                        <h4 class="benefit-title">
+                            <span class="title-ar">مصدر دخل جديد</span>
+                            <span class="title-en hidden">New Revenue Stream</span>
+                        </h4>
+                        <p class="benefit-description">
+                            <span class="desc-ar">تحويل النفايات إلى مصدر ربح بهامش 45%</span>
+                            <span class="desc-en hidden">Converting waste into profit with 45% margin</span>
+                        </p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🌱</div>
+                        <h4 class="benefit-title">
+                            <span class="title-ar">صديق للبيئة</span>
+                            <span class="title-en hidden">Eco-Friendly</span>
+                        </h4>
+                        <p class="benefit-description">
+                            <span class="desc-ar">تقليل البصمة الكربونية بمقدار 15 طن سنوياً</span>
+                            <span class="desc-en hidden">Reducing carbon footprint by 15 tons annually</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section products-section animate-in">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-ar">مجموعة منتجات Shumagh Fresh</span>
+                <span class="title-en hidden">Shumagh Fresh Product Collection</span>
+            </h2>
+            <div class="products-grid" id="productsGrid">
+                <div class="product-card animate-in">
+                    <img src="3.jpg" alt="Classic Triangle" class="product-image">
+                    <h4 class="product-name">
+                        <span class="title-ar ">المثلثي الكلاسيكي</span>
+                        <span class="title-en hidden">Classic Triangle</span>
+                    </h4>
+                    <div class="product-details">
+                        <div class="product-detail">
+                            <strong>
+                                <span class="label-ar ">الحجم:</span>
+                                <span class="label-en hidden">Size:</span>
+                            </strong> 8x8 cm
+                        </div>
+                        <div class="product-detail">
+                            <div class="product-price">15 SAR</div>
+                        </div>
+                    </div>
+                    <div class="product-target">
+                        <span class="target-ar ">السيارات والاستخدام اليومي</span>
+                        <span class="target-en hidden">Cars &amp; Daily use</span>
+                    </div>
+                </div>
+                <div class="product-card animate-in">
+                    <img src="2.jpg" alt="Elegant Rectangle" class="product-image">
+                    <h4 class="product-name">
+                        <span class="title-ar ">المستطيل الأنيق</span>
+                        <span class="title-en hidden">Elegant Rectangle</span>
+                    </h4>
+                    <div class="product-details">
+                        <div class="product-detail">
+                            <strong>
+                                <span class="label-ar ">الحجم:</span>
+                                <span class="label-en hidden">Size:</span>
+                            </strong> 10x6 cm
+                        </div>
+                        <div class="product-detail">
+                            <div class="product-price">15 SAR</div>
+                        </div>
+                    </div>
+                    <div class="product-target">
+                        <span class="target-ar ">المكاتب والسيارات</span>
+                        <span class="target-en hidden">Offices &amp; Cars</span>
+                    </div>
+                </div>
+                <div class="product-card animate-in">
+                    <img src="4.jpg" alt="Modern Circle" class="product-image">
+                    <h4 class="product-name">
+                        <span class="title-ar ">الدائري العصري</span>
+                        <span class="title-en hidden">Modern Circle</span>
+                    </h4>
+                    <div class="product-details">
+                        <div class="product-detail">
+                            <strong>
+                                <span class="label-ar ">الحجم:</span>
+                                <span class="label-en hidden">Size:</span>
+                            </strong> 8 cm diameter
+                        </div>
+                        <div class="product-detail">
+                            <div class="product-price">17 SAR</div>
+                        </div>
+                    </div>
+                    <div class="product-target">
+                        <span class="target-ar ">المنازل والديكور</span>
+                        <span class="target-en hidden">Homes &amp; Decoration</span>
+                    </div>
+                </div>
+                <div class="product-card animate-in">
+                    <img src="5.jpg" alt="Unique Diamond" class="product-image">
+                    <h4 class="product-name">
+                        <span class="title-ar ">المعيني المميز</span>
+                        <span class="title-en hidden">Unique Diamond</span>
+                    </h4>
+                    <div class="product-details">
+                        <div class="product-detail">
+                            <strong>
+                                <span class="label-ar ">الحجم:</span>
+                                <span class="label-en hidden">Size:</span>
+                            </strong> 8x8 cm
+                        </div>
+                        <div class="product-detail">
+                            <div class="product-price">18 SAR</div>
+                        </div>
+                    </div>
+                    <div class="product-target">
+                        <span class="target-ar ">الشباب والتصاميم المميزة</span>
+                        <span class="target-en hidden">Youth &amp; Unique designs</span>
+                    </div>
+                </div>
+                <div class="product-card animate-in">
+                    <img src="6.jpg" alt="Contemporary Hexagon" class="product-image">
+                    <h4 class="product-name">
+                        <span class="title-ar ">السداسي العصري</span>
+                        <span class="title-en hidden">Contemporary Hexagon</span>
+                    </h4>
+                    <div class="product-details">
+                        <div class="product-detail">
+                            <strong>
+                                <span class="label-ar ">الحجم:</span>
+                                <span class="label-en hidden">Size:</span>
+                            </strong> 7 cm diameter
+                        </div>
+                        <div class="product-detail">
+                            <div class="product-price">18 SAR</div>
+                        </div>
+                    </div>
+                    <div class="product-target">
+                        <span class="target-ar ">المساحات العصرية</span>
+                        <span class="target-en hidden">Modern spaces</span>
+                    </div>
+                </div>
+                <div class="product-card animate-in">
+                    <img src="1.jpg" alt="Mini Traditional Shemagh" class="product-image">
+                    <h4 class="product-name">
+                        <span class="title-ar ">الشماغ المصغر التقليدي</span>
+                        <span class="title-en hidden">Mini Traditional Shemagh</span>
+                    </h4>
+                    <div class="product-details">
+                        <div class="product-detail">
+                            <strong>
+                                <span class="label-ar ">الحجم:</span>
+                                <span class="label-en hidden">Size:</span>
+                            </strong> 8x8 cm
+                        </div>
+                        <div class="product-detail">
+                            <div class="product-price">20 SAR</div>
+                        </div>
+                    </div>
+                    <div class="product-target">
+                        <span class="target-ar ">التراث والهدايا التذكارية</span>
+                        <span class="target-en hidden">Heritage &amp; Souvenirs</span>
+                    </div>
+                </div>
+                <div class="product-card animate-in">
+                    <img src="7.jpg" alt="Gift Heart Shape" class="product-image">
+                    <h4 class="product-name">
+                        <span class="title-ar ">القلبي للهدايا</span>
+                        <span class="title-en hidden">Gift Heart Shape</span>
+                    </h4>
+                    <div class="product-details">
+                        <div class="product-detail">
+                            <strong>
+                                <span class="label-ar ">الحجم:</span>
+                                <span class="label-en hidden">Size:</span>
+                            </strong> 8x7 cm
+                        </div>
+                        <div class="product-detail">
+                            <div class="product-price">20 SAR</div>
+                        </div>
+                    </div>
+                    <div class="product-target">
+                        <span class="target-ar ">المناسبات الخاصة</span>
+                        <span class="target-en hidden">Special occasions</span>
+                    </div>
+                </div>
+                <div class="product-card animate-in">
+                    <img src="8.jpg" alt="Luxury Gift Sets" class="product-image">
+                    <h4 class="product-name">
+                        <span class="title-ar ">مجموعات الهدايا الفاخرة</span>
+                        <span class="title-en hidden">Luxury Gift Sets</span>
+                    </h4>
+                    <div class="product-details">
+                        <div class="product-detail">
+                            <strong>
+                                <span class="label-ar ">الحجم:</span>
+                                <span class="label-en hidden">Size:</span>
+                            </strong> Multiple pieces
+                        </div>
+                        <div class="product-detail">
+                            <div class="product-price">50 SAR</div>
+                        </div>
+                    </div>
+                    <div class="product-target">
+                        <span class="target-ar ">الشركات والهدايا الراقية</span>
+                        <span class="target-en hidden">Corporate &amp; Premium gifts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="market" class="section market-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-ar">تحليل السوق</span>
+                <span class="title-en hidden">Market Analysis</span>
+            </h2>
+            <div class="market-content">
+                <div class="market-stats">
+                    <div class="market-stat">
+                        <div class="stat-number">$4.01B</div>
+                        <div class="stat-label">
+                            <span class="label-ar">السوق العالمي بحلول 2032</span>
+                            <span class="label-en hidden">Global Market by 2032</span>
+                        </div>
+                    </div>
+                    <div class="market-stat">
+                        <div class="stat-number">$2.5B</div>
+                        <div class="stat-label">
+                            <span class="label-ar">السوق السعودي للعطور 2025</span>
+                            <span class="label-en hidden">Saudi Perfume Market 2025</span>
+                        </div>
+                    </div>
+                    <div class="market-stat">
+                        <div class="stat-number">6.5%</div>
+                        <div class="stat-label">
+                            <span class="label-ar">معدل النمو السنوي</span>
+                            <span class="label-en hidden">Annual Growth Rate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="market-segments">
+                    <h3 class="segments-title">
+                        <span class="title-ar">الشرائح المستهدفة</span>
+                        <span class="title-en hidden">Target Segments</span>
+                    </h3>
+                    <div class="segments-chart">
+                        <canvas id="marketChart" style="position: relative; height: 400px;"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="financials" class="section financials-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-ar">التوقعات المالية</span>
+                <span class="title-en hidden">Financial Projections</span>
+            </h2>
+            <div class="financials-content">
+                <div class="financial-highlights">
+                    <div class="highlight-item">
+                        <div class="highlight-number">1.35M</div>
+                        <div class="highlight-label">
+                            <span class="label-ar">ريال إيرادات السنة الأولى</span>
+                            <span class="label-en hidden">SAR Year 1 Revenue</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-number">45%</div>
+                        <div class="highlight-label">
+                            <span class="label-ar">هامش الربح المتوقع</span>
+                            <span class="label-en hidden">Expected Profit Margin</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-number">75K</div>
+                        <div class="highlight-label">
+                            <span class="label-ar">وحدة مبيعات السنة الأولى</span>
+                            <span class="label-en hidden">Year 1 Units Sold</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-number">607.5K</div>
+                        <div class="highlight-label">
+                            <span class="label-ar">ريال ربح السنة الأولى</span>
+                            <span class="label-en hidden">SAR Year 1 Profit</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-strategy">
+                    <h3 class="pricing-title">
+                        <span class="title-ar">استراتيجية التسعير</span>
+                        <span class="title-en hidden">Pricing Strategy</span>
+                    </h3>
+                    <div class="pricing-chart">
+                        <canvas id="pricingChart" style="position: relative; height: 300px;"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="marketing" class="section marketing-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-ar">استراتيجية التسويق</span>
+                <span class="title-en hidden">Marketing Strategy</span>
+            </h2>
+            <div class="marketing-content">
+                <div class="marketing-mix">
+                    <div class="marketing-channel">
+                        <div class="channel-percentage">40%</div>
+                        <h4 class="channel-title">
+                            <span class="title-ar">التسويق الرقمي</span>
+                            <span class="title-en hidden">Digital Marketing</span>
+                        </h4>
+                        <p class="channel-description">
+                            <span class="desc-ar">وسائل التواصل الاجتماعي والتجارة الإلكترونية</span>
+                            <span class="desc-en hidden">Social media and e-commerce platforms</span>
+                        </p>
+                    </div>
+                    <div class="marketing-channel">
+                        <div class="channel-percentage">35%</div>
+                        <h4 class="channel-title">
+                            <span class="title-ar">التسويق التقليدي</span>
+                            <span class="title-en hidden">Traditional Marketing</span>
+                        </h4>
+                        <p class="channel-description">
+                            <span class="desc-ar">المعارض والمتاجر التقليدية</span>
+                            <span class="desc-en hidden">Exhibitions and traditional stores</span>
+                        </p>
+                    </div>
+                    <div class="marketing-channel">
+                        <div class="channel-percentage">15%</div>
+                        <h4 class="channel-title">
+                            <span class="title-ar">الشراكات الاستراتيجية</span>
+                            <span class="title-en hidden">Strategic Partnerships</span>
+                        </h4>
+                        <p class="channel-description">
+                            <span class="desc-ar">شراكات مع موزعي العطور والهدايا</span>
+                            <span class="desc-en hidden">Partnerships with perfume and gift distributors</span>
+                        </p>
+                    </div>
+                    <div class="marketing-channel">
+                        <div class="channel-percentage">10%</div>
+                        <h4 class="channel-title">
+                            <span class="title-ar">التسويق المباشر</span>
+                            <span class="title-en hidden">Direct Marketing</span>
+                        </h4>
+                        <p class="channel-description">
+                            <span class="desc-ar">المبيعات المباشرة والعملاء المؤسسيين</span>
+                            <span class="desc-en hidden">Direct sales and corporate clients</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-ar">خارطة الطريق</span>
+                <span class="title-en hidden">Roadmap</span>
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h4 class="timeline-title">
+                            <span class="title-ar">مرحلة التطوير (الشهر 1-2)</span>
+                            <span class="title-en hidden">Development Phase (Months 1-2)</span>
+                        </h4>
+                        <p class="timeline-description">
+                            <span class="desc-ar">تطوير المنتج والتصميم النهائي وإعداد خطوط الإنتاج</span>
+                            <span class="desc-en hidden">Product development, final design, and production line
+                                setup</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h4 class="timeline-title">
+                            <span class="title-ar">الإطلاق التجريبي (الشهر 3-4)</span>
+                            <span class="title-en hidden">Soft Launch (Months 3-4)</span>
+                        </h4>
+                        <p class="timeline-description">
+                            <span class="desc-ar">إطلاق محدود لاختبار السوق وجمع التغذية الراجعة</span>
+                            <span class="desc-en hidden">Limited launch for market testing and feedback
+                                collection</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h4 class="timeline-title">
+                            <span class="title-ar">التوسع الكامل (الشهر 5-6)</span>
+                            <span class="title-en hidden">Full Expansion (Months 5-6)</span>
+                        </h4>
+                        <p class="timeline-description">
+                            <span class="desc-ar">الإطلاق الكامل وتوسيع نطاق التوزيع والتسويق</span>
+                            <span class="desc-en hidden">Full launch and expansion of distribution and marketing</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="contact-title">
+                    <span class="title-ar">انضم إلى رحلة الابتكار</span>
+                    <span class="title-en hidden">Join the Innovation Journey</span>
+                </h2>
+                <p class="contact-description">
+                    <span class="desc-ar">كن جزءاً من مشروع يحول النفايات إلى قيمة ويحافظ على التراث السعودي</span>
+                    <span class="desc-en hidden">Be part of a project that transforms waste into value while preserving
+                        Saudi heritage</span>
+                </p>
+                <div class="contact-buttons">
+                    <button class="btn btn--primary btn--lg">
+                        <span class="btn-ar">طلب استثمار</span>
+                        <span class="btn-en hidden">Investment Inquiry</span>
+                    </button>
+                    <button class="btn btn--outline btn--lg">
+                        <span class="btn-ar">شراكة استراتيجية</span>
+                        <span class="btn-en hidden">Strategic Partnership</span>
+                    </button>
+                </div>
+                <div class="contact-info">
+                    <p class="company-name">Castle Shemagh Company</p>
+                    <p class="company-tagline">
+                        <span class="tagline-ar">من خيوط التراث إلى عبق المستقبل</span>
+                        <span class="tagline-en hidden">From Heritage Threads to Fresh Fragrance</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                <span class="text-ar">© 2025 Castle Shemagh. جميع الحقوق محفوظة.</span>
+                <span class="text-en hidden">© 2025 Castle Shemagh. All rights reserved.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
